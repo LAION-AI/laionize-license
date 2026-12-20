@@ -38,7 +38,7 @@ Projects using these licenses should accurately describe them as **LAIONIZE-lice
 
 ### 4. Do these licenses target specific companies?
 
-**No.** They are strictly **conduct-based, not company-based**. No organization is named in either license. Any organization whose control group has never maintained a Qualifying Restriction has **no waiting period** and is eligible immediately (Section B.1). Any Restricted Organization can become eligible again solely by changing its conduct and maintaining compliance for 365 consecutive days (Sections A.5, B.4).
+**No.** They are strictly **conduct-based, not company-based**. The dated note in each draft records [LAION’s assessment of Anthropic](./AGENT-COMPLIANCE.md#provider-assessment). The same eligibility test applies to every provider. Any organization whose control group has never maintained a Qualifying Restriction has **no waiting period** and is eligible immediately (Section B.1). Any Restricted Organization can become eligible again solely by changing its conduct and maintaining compliance for 365 consecutive days (Sections A.5, B.4).
 
 ---
 
