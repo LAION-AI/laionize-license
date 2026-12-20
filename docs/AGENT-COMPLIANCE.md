@@ -44,7 +44,9 @@ Before processing a LAIONIZE-licensed Work, the operator and agent must check **
 flowchart TD
     A["Encounter LAIONIZE-licensed Work"] --> B["Read LICENSE & rights metadata only (Sec. A.6)"]
     B --> C["Identify Principal + Agent Operator + Control Groups (Sec. B.3)"]
-    C --> D{"Reasonable doubt about eligibility?"}
+    C --> Q{"Any known exclusion?"}
+    Q -- "Yes" --> M["Do NOT proceed under this License"]
+    Q -- "No" --> D{"Reasonable doubt about eligibility?"}
     D -- "No credible doubt" --> E["Proceed under License terms"]
     D -- "Yes (reasonable doubt)" --> F["STOP: Do not process Work contents"]
     F --> G{"Can agent browse public web?"}
@@ -55,7 +57,10 @@ flowchart TD
     J --> K["Record date, sources & rationale (Sec. B.3)"]
     K --> L{"Material doubt resolved & eligible?"}
     L -- "Yes (no Qualifying Restriction or 365+ days compliant)" --> E
-    L -- "No (Restricted or doubt remains)" --> M["Do NOT proceed under this License"]
+    L -- "No (Restricted or doubt remains)" --> M
+    M -- "Agent or operator excluded" --> N["Explain and request a switch to a verified eligible competitor"]
+    M -- "Principal excluded" --> O["Switching tools cannot cure this exclusion"]
+    M -- "Unresolved doubt" --> P["Pause pending review"]
 ```
 
 ### Mandatory Safeguards During Verification

@@ -97,7 +97,7 @@ You must not be acting for the Restricted Organization, at its direction, or for
 - The exclusion *"also covers processing by an AI agent the organization operates for customers."*
 - You *"must not arrange these acts indirectly, knowingly supply the Work for such acts, or submit it to a service for processing by a Restricted Organization."*
 
-The **sole exception** is **Section A.6 (License inspection)**: anyone (including any AI agent) may read, copy, and process the `LICENSE` file and the minimum accompanying rights metadata needed to check eligibility—nothing else in the Work.
+**Section A.6** allows anyone, including an AI agent, to inspect the license and the minimum rights metadata needed to check eligibility. An excluded agent’s operator must ensure the agent stops, explains why and asks you to switch to a competing provider verified as eligible under Section B. Switching tools cannot make a restricted principal eligible. **Section C.3** preserves independent legal rights and separate permissions.
 
 ### 11. What does "NonCommercial" mean in `LAIONIZE NC`?
 
