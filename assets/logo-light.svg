@@ -1,0 +1,99 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 860 184" width="860" height="184" role="img" aria-label="LAIONIZE License — Open AI research deserves reciprocity">
+  <title>LAIONIZE License — Open AI research deserves reciprocity.</title>
+  <desc>LAIONIZE License hero banner featuring the LAION paw reciprocity emblem and custom vector wordmark.</desc>
+  <!-- Paw and lettering adapted from https://laion.ai/images/logo.svg and official LAIONIZE badges -->
+  <defs>
+    <linearGradient id="banner-bg-light" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#F2FAF8"/>
+      <stop offset="55%" stop-color="#FFFFFF"/>
+      <stop offset="100%" stop-color="#FFF7F0"/>
+    </linearGradient>
+    <linearGradient id="banner-stroke-light" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#007E71" stop-opacity="0.34"/>
+      <stop offset="50%" stop-color="#1D374E" stop-opacity="0.16"/>
+      <stop offset="100%" stop-color="#C9421A" stop-opacity="0.34"/>
+    </linearGradient>
+    <linearGradient id="mark-navy-light" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#172D41"/>
+      <stop offset="55%" stop-color="#1D374E"/>
+      <stop offset="100%" stop-color="#122434"/>
+    </linearGradient>
+    <linearGradient id="teal-light" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#50E4C4"/>
+      <stop offset="100%" stop-color="#009E8E"/>
+    </linearGradient>
+    <linearGradient id="orange-light" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#FFA459"/>
+      <stop offset="100%" stop-color="#D95322"/>
+    </linearGradient>
+    <linearGradient id="paw-pad-light" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#6BF0D4"/>
+      <stop offset="55%" stop-color="#50E4C4"/>
+      <stop offset="100%" stop-color="#1AB89E"/>
+    </linearGradient>
+  </defs>
+
+  <!-- Banner surface -->
+  <rect x="2" y="2" width="856" height="180" rx="22" fill="url(#banner-bg-light)" stroke="url(#banner-stroke-light)" stroke-width="1.5"/>
+
+  <!-- Soft ambient corner glows -->
+  <circle cx="96" cy="92" r="78" fill="#007E71" fill-opacity="0.06"/>
+  <circle cx="780" cy="92" r="96" fill="#C9421A" fill-opacity="0.05"/>
+
+  <!-- Left LAION Paw Reciprocity Seal (136x136) -->
+  <g transform="translate(28, 24) scale(0.85)">
+    <rect x="6" y="6" width="148" height="148" rx="34" fill="url(#mark-navy-light)"/>
+    <path d="M 22.56 71.93 A 58 58 0 0 1 125.70 44.29" fill="none" stroke="url(#teal-light)" stroke-width="4.4" stroke-linecap="round"/>
+    <path d="M 124.83 34.33 L 125.70 44.29 L 116.25 41.04" fill="none" stroke="#50E4C4" stroke-width="3.9" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M 137.44 88.07 A 58 58 0 0 1 34.30 115.71" fill="none" stroke="url(#orange-light)" stroke-width="4.4" stroke-linecap="round"/>
+    <path d="M 35.17 125.67 L 34.30 115.71 L 43.75 118.96" fill="none" stroke="#FFA459" stroke-width="3.9" stroke-linecap="round" stroke-linejoin="round"/>
+    <g transform="translate(45.37 44.96) scale(0.1273)" fill-rule="evenodd">
+      <path fill="#FFFFFF" d="M61.3 313.0c-69.14-42.9-83.4-154.1-22.3-209.8 39.5-16.3 69.5 27.56 78.6 60.6 22.1 37.43 27.0 87.9-6.8 120.3-13.0 14.4-30.3 25.17-49.4 29.0ZM478.9 307.5c-34.8-19.6-84.0-57.8-61.1-102.7 22.4-34.9 39.6-89.9 86.5-95.3 43.3-3.2 61.6 44.3 61.1 80.3-1.06 43.67-18.3 93.7-58.6 115.4-8.7 3.7-18.7 5.0-27.9 2.3ZM186.3 233.7c-51.5-31.0-54.4-98.1-58.6-151.5-.819-51.4 75.6-97.6 106.0-43.2 21.0 44.82 46.0 97.5 26.7 147.3-12.2 29.5-44.9 42.3-74.2 47.46ZM373.9 233.44c-61.1 1.8-92.9-69.5-77.1-121.9.364-42.0 15.7-114.9 71.9-103.3 60.7 23.5 73.6 106.1 44.67 158.9-14.5 21.4-13.3 53.84-39.5 66.3Z"/>
+      <path fill="url(#paw-pad-light)" d="M283.1 577.9c-34.9-27.7-86.4 3.5-120.8-30.5-48.6-23.9-42.27-80.3-60.5-122.1-27.6-36.1-20.0-84.6 11.8-115.3 45.0-59.0 125.67-80.0 196.7-70.5 56.6 11.6 107.3 42.5 153.9 75.4 35.6 26.01 30.3 72.0 3.4 101.6-20.0 41.7-32.1 94.1-74.5 119.2-35.27-5.0-107.0-35.85-97.9 31.34-1.7 5.5-6.5 9.7-12.0 10.83Z"/>
+    </g>
+  </g>
+
+  <!-- Eyebrow label -->
+  <text x="196" y="50" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="12" font-weight="700" letter-spacing="2.8" fill="#007E71">OPEN RESEARCH RECIPROCITY</text>
+
+  <!-- Custom vector wordmark: LAIONIZE -->
+  <g transform="translate(194, 65) scale(0.415, 0.42)" fill="#1D374E" fill-rule="evenodd">
+    <path transform="translate(0 0)" d="M0 0 H22 V80 H63 V100 H0Z"/>
+    <path transform="translate(70 0)" d="M0 100 L34 0 H55 L89 100 H65 L59 80 H29 L23 100Z M34 62 H54 L44 27Z"/>
+    <path transform="translate(169 0)" d="M0 0 H22 V100 H0Z"/>
+    <path transform="translate(204 0)" d="M0 42 C0 14 15 -2 40 -2 C65 -2 80 14 80 42 V58 C80 86 65 102 40 102 C15 102 0 86 0 58Z M22 41 V59 C22 75 28 82 40 82 C52 82 58 75 58 59 V41 C58 25 52 18 40 18 C28 18 22 25 22 41Z"/>
+    <path transform="translate(297 0)" d="M0 100 V0 H20 L57 60 V0 H78 V100 H58 L21 40 V100Z"/>
+    <path transform="translate(388 0)" d="M0 0 H22 V100 H0Z"/>
+    <path transform="translate(422 0)" d="M1 0 H70 V17 L27 81 H71 V100 H0 V83 L43 19 H1Z"/>
+    <path transform="translate(505 0)" d="M0 0 H66 V19 H22 V40 H60 V59 H22 V81 H66 V100 H0Z"/>
+  </g>
+
+  <!-- Custom vector wordmark: LICENSE -->
+  <g transform="translate(454, 72) scale(0.32, 0.35)" fill="#526D85" fill-rule="evenodd">
+    <path transform="translate(0 0)" d="M0 0 H22 V80 H63 V100 H0Z"/>
+    <path transform="translate(82 0)" d="M0 0 H22 V100 H0Z"/>
+    <path transform="translate(123 0)" d="M77 31 L56 36 C54 24 48 18 39 18 C28 18 22 25 22 42 V58 C22 75 28 82 39 82 C49 82 54 76 56 64 L77 69 C73 91 60 102 39 102 C14 102 0 86 0 58 V42 C0 14 14 -2 39 -2 C60 -2 73 9 77 31Z"/>
+    <path transform="translate(219 0)" d="M0 0 H66 V19 H22 V40 H60 V59 H22 V81 H66 V100 H0Z"/>
+    <path transform="translate(304 0)" d="M0 100 V0 H20 L57 60 V0 H78 V100 H58 L21 40 V100Z"/>
+    <path transform="translate(401 0)" d="M73 15 L60 30 C53 22 45 18 34 18 C26 18 21 21 21 28 C21 34 25 37 37 39 C65 44 74 52 74 70 C74 90 59 102 36 102 Q11 102 -2 86 L11 70 Q23 82 38 82 C47 82 52 78 52 72 C52 66 49 63 35 61 C11 57 0 49 0 30 C0 11 14 -2 35 -2 Q59 -2 73 15Z"/>
+    <path transform="translate(495 0)" d="M0 0 H66 V19 H22 V40 H60 V59 H22 V81 H66 V100 H0Z"/>
+  </g>
+
+  <!-- Crisp dual-variant accent rule (Teal + Terracotta) -->
+  <rect x="196" y="121" width="90" height="3.5" rx="1.75" fill="#007E71"/>
+  <rect x="292" y="121" width="90" height="3.5" rx="1.75" fill="#C9421A"/>
+
+  <!-- Tagline -->
+  <text x="196" y="149" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="15.5" font-weight="500" fill="#334E68">Open AI research deserves reciprocity · Conduct-based, not company-based</text>
+
+  <!-- Variant indicator pills matching official badge palette -->
+  <g transform="translate(656, 28)">
+    <rect x="0" y="0" width="76" height="24" rx="12" fill="#E6F7F4" stroke="#007E71" stroke-opacity="0.34" stroke-width="1"/>
+    <circle cx="13" cy="12" r="4" fill="#007E71"/>
+    <text x="23" y="16" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="11" font-weight="700" fill="#005F56">v1.0</text>
+
+    <rect x="84" y="0" width="92" height="24" rx="12" fill="#FFF0E6" stroke="#C9421A" stroke-opacity="0.34" stroke-width="1"/>
+    <circle cx="97" cy="12" r="4" fill="#C9421A"/>
+    <text x="107" y="16" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="11" font-weight="700" fill="#9E3112">NC v1.0</text>
+  </g>
+</svg>
