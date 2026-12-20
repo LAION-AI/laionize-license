@@ -1,4 +1,8 @@
-# Draft Refinements Log (v1.0 Draft)
+# LAIONIZE 1.0 revision history
+
+## Version 1.0
+
+Both PDF and Markdown editions open with an explanatory preface. The terms begin with Section A on page 3 of the PDFs. The plain text editions start directly with the license. This release removes draft labels from the titles and notice examples. Sections A–C and 1–9 are unchanged from the [last review version](https://github.com/LAION-AI/laionize-license/tree/892a5b95fafaf44ac8273bfc937c843fa37fe1ae/licenses).
 
 ## 20 December 2026 · Agent notice
 

@@ -1,6 +1,6 @@
-# Release Notice Template — LAIONIZE NC License 1.0 (Draft)
+# Release Notice Template — LAIONIZE NC License 1.0
 
-Replace the bracketed fields below and include this notice in your `README.md`, model/dataset card, or release metadata alongside the full text of [`LAIONIZE-NC-1.0-draft.txt`](../licenses/LAIONIZE-NC-1.0-draft.txt) saved as `LICENSE`.
+Replace the bracketed fields below and include this notice in your `README.md`, model/dataset card, or release metadata alongside the full text of [`LAIONIZE-NC-1.0.txt`](../licenses/LAIONIZE-NC-1.0.txt) saved as `LICENSE`.
 
 ---
 
@@ -8,7 +8,7 @@ Replace the bracketed fields below and include this notice in your `README.md`, 
 
 ```text
 [Work Name and Version] is licensed by [Rights Holder / Organization] under the
-LAIONIZE NC License, Version 1.0 (Draft for review). NonCommercial use only;
+LAIONIZE NC License, Version 1.0. NonCommercial use only;
 no author attribution is required. See the accompanying LICENSE file for
 eligibility, AI agent verification, and redistribution conditions.
 Exclusions: [list separately licensed components, or "none"].
@@ -22,7 +22,7 @@ Under Sections **C.1** and **4(b)**, a manifest clarifies which files are covere
 work: "[Work Name]"
 version: "[v1.0.0]"
 rights_holder: "[Rights Holder / Organization]"
-license: "LAIONIZE-NC-1.0-draft"
+license: "LAIONIZE-NC-1.0"
 license_file: "LICENSE"
 commercial_use: false
 attribution_required: false

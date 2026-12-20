@@ -1,6 +1,6 @@
-# Release Notice Template — LAIONIZE License 1.0 (Draft)
+# Release Notice Template — LAIONIZE License 1.0
 
-Replace the bracketed fields below and include this notice in your `README.md`, model/dataset card, or a root `NOTICE` file alongside the full text of [`LAIONIZE-1.0-draft.txt`](../licenses/LAIONIZE-1.0-draft.txt) saved as `LICENSE`.
+Replace the bracketed fields below and include this notice in your `README.md`, model/dataset card, or a root `NOTICE` file alongside the full text of [`LAIONIZE-1.0.txt`](../licenses/LAIONIZE-1.0.txt) saved as `LICENSE`.
 
 ---
 
@@ -8,7 +8,7 @@ Replace the bracketed fields below and include this notice in your `README.md`, 
 
 ```text
 [Work Name and Version] is licensed by [Rights Holder / Organization] under the
-LAIONIZE License, Version 1.0 (Draft for review). See the accompanying LICENSE
+LAIONIZE License, Version 1.0. See the accompanying LICENSE
 file for eligibility, AI agent verification, and redistribution conditions.
 Exclusions: [list separately licensed components, or "none"].
 ```
@@ -21,7 +21,7 @@ Under Sections **C.1** and **4(b)**, a manifest clarifies which files are covere
 work: "[Work Name]"
 version: "[v1.0.0]"
 rights_holder: "[Rights Holder / Organization]"
-license: "LAIONIZE-1.0-draft"
+license: "LAIONIZE-1.0"
 license_file: "LICENSE"
 covered_materials:
   - path: "weights/*.safetensors"

@@ -1,6 +1,6 @@
 # Contributing & Public Review
 
-Both **LAIONIZE 1.0** and **LAIONIZE NC 1.0** are currently in **Draft for review**. We warmly welcome feedback from open-source maintainers, independent AI researchers, legal scholars, policy experts, and AI agent developers.
+Version 1.0 of **LAIONIZE** and **LAIONIZE NC** is available. Please propose changes to the terms for a future version. We warmly welcome feedback from open-source maintainers, independent AI researchers, legal scholars, policy experts, and AI agent developers.
 
 ## Ways to Contribute
 
@@ -13,7 +13,7 @@ Both **LAIONIZE 1.0** and **LAIONIZE NC 1.0** are currently in **Draft for revie
 - **Keep it conduct-based:** Apply the same eligibility conditions to every company. Keep named assessments dated, sourced, and clearly separate from the operative test.
 - **Keep it concise and readable:** Both humans and AI agents need to understand Sections A–C quickly without wading through dense legalese.
 - **Preserve variant alignment:** When proposing edits to Sections A–C.4 or Sections 1–8, check whether the change should apply consistently across both `LAIONIZE` and `LAIONIZE NC` (and both `.md` and `.txt` files).
-- **Document intent:** Explain the concrete scenario your proposal addresses and whether it affects backward compatibility with existing drafts.
+- **Document intent:** Explain the concrete scenario your proposal addresses and whether it affects backward compatibility with published versions.
 
 ## Important Disclaimer
 

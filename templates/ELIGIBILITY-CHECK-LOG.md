@@ -14,7 +14,7 @@ Use this template to document pre-use eligibility reviews under **Section B.3** 
 | **Review Date (UTC)** | `YYYY-MM-DD` |
 | **Reviewer (Human / Agent + Human Sign-Off)** | `[Name / Role]` |
 | **Licensed Work & Version** | `[Work Name & Version]` |
-| **License Variant** | `[LAIONIZE 1.0 Draft / LAIONIZE NC 1.0 Draft]` |
+| **License Variant** | `[LAIONIZE 1.0 / LAIONIZE NC 1.0]` |
 | **Trigger for Review** | `[Initial pre-use check / Material policy change / Credible contrary evidence]` |
 
 ## 2. Parties & Control Groups Identified (Sections B.1 & B.3)

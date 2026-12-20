@@ -1,20 +1,20 @@
 ---
-name: Clause Feedback (v1.0 Draft)
+name: Clause Feedback (v1.0)
 about: Suggest a clarification, edge-case fix, or legal improvement to a specific section
 title: "[Clause Review] "
-labels: draft-review
+labels: feedback
 ---
 
 ### License Variant
-- [ ] LAIONIZE 1.0 Draft
-- [ ] LAIONIZE NC 1.0 Draft
+- [ ] LAIONIZE 1.0
+- [ ] LAIONIZE NC 1.0
 - [ ] Both variants
 
 ### Section Reference
 *(e.g., Section A.3, Section B.2, Section C.5, Section 4(b))*
 
 ### Issue or Ambiguity
-Describe what is unclear, ambiguous, or problematic in the current draft wording.
+Describe what is unclear, ambiguous, or problematic in the current wording.
 
 ### Concrete Scenario / Edge Case
 Provide a real-world example illustrating how this clause behaves or could be misinterpreted.

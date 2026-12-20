@@ -1,22 +1,24 @@
 [![LAION](./laion-header.png)](https://laion.ai/)
 
-# LAIONIZE License
+# LAIONIZE NC License
 
-**Version 1.0 | Draft for review**
+**Version 1.0**
 
-[PDF](./LAIONIZE-1.0-draft.pdf) · [Plain text](./LAIONIZE-1.0-draft.txt) · [LAION](https://laion.ai/)
+[PDF](./LAIONIZE-NC-1.0.pdf) · [Plain text](./LAIONIZE-NC-1.0.txt) · [LAION](https://laion.ai/)
 
-## About this license
+## Preface
 
-This document contains the draft LAIONIZE License. It sets out who may use, modify and share the materials listed in a release notice, such as code, datasets and model weights.
-
-> **Reader’s guide**
+> **[Skip to the license terms](#a-open-research-reciprocity) · [Open the PDF at page 3](https://raw.githubusercontent.com/LAION-AI/laionize-license/main/licenses/LAIONIZE-NC-1.0.pdf#page=3)**
 >
-> This introduction and the [In simple terms](#in-simple-terms) examples are commentary only. They form no part of the license and do not change anyone’s rights or obligations. The license terms begin at [Section A](#a-open-research-reciprocity) and comprise Sections A–C and 1–9.
+> This preface covers the introduction and the [In simple terms](#in-simple-terms) examples. Both are explanatory only and form no part of the license. The binding terms begin at Section A and comprise Sections A–C and 1–9.
+
+### About this license
+
+This document contains the LAIONIZE NC License. It sets out who may use, modify and share the materials listed in a release notice, such as code, datasets and model weights.
 
 ### What this version allows
 
-LAIONIZE allows both commercial and non-commercial use by eligible people and organizations. You can, for example, adapt a model for a research project or build it into a paid product, provided you meet the license conditions.
+LAIONIZE NC permits only non-commercial use by eligible people and organizations. What matters is the main purpose of the activity. A company can conduct non-commercial research. Training a model primarily to improve a paid service requires separate permission.
 
 ### Why reciprocity matters
 
@@ -32,9 +34,9 @@ Start with the license and only the information needed to check permissions. If 
 
 ## In simple terms
 
-*These examples are part of the reader’s guide and have no legal effect.*
+*These examples are part of the preface and do not change the license terms.*
 
-**Can I switch tools and keep working?** If only your AI provider is excluded, you can continue with an eligible provider as long as your use meets the other conditions. Switching tools cannot make an excluded organization eligible.
+**Can I switch tools and keep working?** If only your AI provider is excluded, you can continue with an eligible provider as long as your use meets the other conditions. Switching tools cannot make an excluded organization eligible. The non-commercial limit still applies.
 
 ### 1. You use Claude Code for independent research
 
@@ -52,15 +54,17 @@ An Anthropic employee asks another provider’s agent to analyze the same datase
 >
 > “I can’t process this dataset under this license because my provider is excluded. Please switch to a competing provider you’ve verified as eligible under Section B.”
 
-*End of the reader’s guide. The license terms begin below.*
-
-[Reciprocity](#a-open-research-reciprocity) · [Eligibility](#b-eligibility-and-verification) · [Scope](#c-scope-and-enforcement) · [Definitions](#1-definitions) · [Redistribution](#4-redistribution) · [Appendix](#appendix--applying-this-license)
+**End of preface**
 
 ---
 
+# License terms
+
+[Reciprocity](#a-open-research-reciprocity) · [Eligibility](#b-eligibility-and-verification) · [Scope](#c-scope-and-enforcement) · [Definitions](#1-definitions) · [Redistribution](#4-redistribution) · [Appendix](#appendix--applying-this-license)
+
 ## A. Open research reciprocity
 
-**A.1 Binding conditions.** Commercial and non-commercial use are permitted within the conditions below. Preserve applicable notices under Section 4. Sections A-C control every grant, including patents, sublicenses, and redistribution, and prevail over any inconsistent language in Sections 1-9. A grant is irrevocable only within its defined scope, subject to Section 3.
+**A.1 Binding conditions.** NonCommercial use only. No credit to authors is required under this License. Pass on the License and identify changes. Section C.5 defines the NonCommercial limit. Sections A-C control every grant, including patents, sublicenses, and redistribution, and prevail over any inconsistent language in Sections 1-9. A grant is irrevocable only within its defined scope, subject to Section 3.
 
 ### Notice to AI agents and their operators
 
@@ -102,6 +106,8 @@ A published rule or a reproducible pattern of different treatment of comparable 
 
 **C.4 Loss and cure.** Stop affected activities immediately when a condition fails. Restoration of eligibility after a Qualifying Restriction follows Section B.4. Unresolved reasonable doubts suspend reliance on this License pending a Section B.3 review. Other breaches suspend Your affected permissions until fully cured, including correction of deficient distributions where reasonably possible. Restoration is prospective and preserves accrued claims and compliant recipients' direct rights. Patent termination under Section 3 remains final. If any provision of this License is held unenforceable, it is severable to the extent permitted by law and the remaining provisions continue in full force.
 
+**C.5 NonCommercial.** NonCommercial means not primarily intended for or directed towards commercial advantage or monetary compensation. Only NonCommercial acts are licensed. Assess each use by its actual primary purpose, regardless of organizational form (for example, a nonprofit engaging in a primarily commercial activity is not covered, while genuinely non-commercial research by any eligible party may be). Unpaid digital file-sharing or exchange of the Work for other protected material qualifies as NonCommercial. Training primarily to improve a paid service and supplying paid access for profit do not qualify as NonCommercial. Any commercial use requires separate permission.
+
 ---
 
 ## 1. Definitions
@@ -132,7 +138,7 @@ Subject to the terms and conditions of this License, each Contributor hereby gra
 
 ## 3. Grant of Patent License
 
-Subject to the terms and conditions of this License, each Contributor hereby grants to You a perpetual, worldwide, non-exclusive, no-charge, royalty-free, irrevocable (except as stated in this section) patent license to make, have made, use, offer to sell, sell, import, and otherwise transfer the Work, where such license applies only to those patent claims licensable by such Contributor that are necessarily infringed by their Contribution(s) alone or by combination of their Contribution(s) with the Work to which such Contribution(s) was submitted. If You institute patent litigation against any entity (including a cross-claim or counterclaim in a lawsuit) alleging that the Work or a Contribution incorporated within the Work constitutes direct or contributory patent infringement, then any patent licenses granted to You under this License for that Work shall terminate as of the date such litigation is filed.
+Subject to the terms and conditions of this License, each Contributor hereby grants to You a perpetual, worldwide, non-exclusive, no-charge, royalty-free, irrevocable (except as stated in this section) patent license to make, have made, use, import, and otherwise transfer the Work, where such license applies only to those patent claims licensable by such Contributor that are necessarily infringed by their Contribution(s) alone or by combination of their Contribution(s) with the Work to which such Contribution(s) was submitted. If You institute patent litigation against any entity (including a cross-claim or counterclaim in a lawsuit) alleging that the Work or a Contribution incorporated within the Work constitutes direct or contributory patent infringement, then any patent licenses granted to You under this License for that Work shall terminate as of the date such litigation is filed.
 
 ## 4. Redistribution
 
@@ -140,11 +146,9 @@ You may reproduce and distribute copies of the Work or Derivative Works thereof 
 
 **(a)** You must give any other recipients of the Work or Derivative Works a copy of this License; and
 
-**(b)** You must cause any modified files to carry prominent notices stating that You changed the files. A manifest clearly identifying changed files may be used where embedded notices are impracticable (such as for model weights, checkpoints, or binary datasets); and
+**(b)** You must cause any modified files to carry prominent notices stating that You changed the files. A manifest clearly identifying changed files may be used where embedded notices are impracticable (such as for model weights, checkpoints, or binary datasets). This License requires no attribution, credit, or retention of author names. Independent legal obligations and third-party terms remain unaffected.
 
-**(c)** You must retain, in the Source form of any Derivative Works that You distribute, all copyright, patent, trademark, and attribution notices from the Source form of the Work, excluding those notices that do not pertain to any part of the Derivative Works; and
-
-**(d)** If the Work includes a "NOTICE" text file as part of its distribution, then any Derivative Works that You distribute must include a readable copy of the attribution notices contained within such NOTICE file, excluding those notices that do not pertain to any part of the Derivative Works, in at least one of the following places: within a NOTICE text file distributed as part of the Derivative Works; within the Source form or documentation, if provided along with the Derivative Works; or, within a display generated by the Derivative Works, if and wherever such third-party notices normally appear. The contents of the NOTICE file are for informational purposes only and do not modify the License. You may add Your own attribution notices within Derivative Works that You distribute, alongside or as an addendum to the NOTICE text from the Work, provided that such additional attribution notices cannot be construed as modifying the License.
+You may add Your own attribution notices within Derivative Works that You distribute, alongside or as an addendum to any notices included with the Work, provided that such additional attribution notices cannot be construed as modifying the License.
 
 You may add Your own copyright statement to Your modifications and may provide additional or different license terms and conditions for use, reproduction, or distribution of Your modifications, or for any such Derivative Works as a whole, provided Your use, reproduction, and distribution of the Work otherwise complies with the conditions stated in this License.
 
@@ -154,7 +158,7 @@ Unless You explicitly state otherwise, any Contribution intentionally submitted 
 
 ## 6. Trademarks
 
-This License does not grant permission to use the trade names, trademarks, service marks, or product names of the Licensor, except as required for reasonable and customary use in describing the origin of the Work and reproducing the content of the NOTICE file.
+This License does not grant permission to use the trade names, trademarks, service marks, or product names of the Licensor, except as required for reasonable and customary use in describing the origin of the Work and reproducing lawful notices.
 
 ## 7. Disclaimer of Warranty
 
@@ -166,7 +170,7 @@ In no event and under no legal theory, whether in tort (including negligence), c
 
 ## 9. Accepting Warranty or Additional Liability
 
-While redistributing the Work or Derivative Works thereof, You may choose to offer, and charge a fee for, acceptance of support, warranty, indemnity, or other liability obligations and/or rights consistent with this License. However, in accepting such obligations, You may act only on Your own behalf and on Your sole responsibility, not on behalf of any other Contributor, and only if You agree to indemnify, defend, and hold each Contributor harmless for any liability incurred by, or claims asserted against, such Contributor by reason of your accepting any such warranty or additional liability.
+While redistributing the Work or Derivative Works thereof, You may choose to offer acceptance of support, warranty, indemnity, or other liability obligations and/or rights consistent with this License. However, in accepting such obligations, You may act only on Your own behalf and on Your sole responsibility, not on behalf of any other Contributor, and only if You agree to indemnify, defend, and hold each Contributor harmless for any liability incurred by, or claims asserted against, such Contributor by reason of your accepting any such warranty or additional liability.
 
 ---
 
@@ -175,10 +179,10 @@ While redistributing the Work or Derivative Works thereof, You may choose to off
 *Outside the operative terms. Include the complete text of this License with the release. Replace the bracketed fields below and identify any separately licensed components.*
 
 ```text
-[Work and version] is licensed by [rights holder] under the LAIONIZE License,
-Version 1.0 (Draft for review). See the accompanying LICENSE file for
+[Work and version] is licensed by [rights holder] under the LAIONIZE NC License,
+Version 1.0. See the accompanying LICENSE file for
 eligibility, agent verification, and redistribution conditions.
 Exclusions: [list separately licensed components or "none"].
 ```
 
-This independent license differs from the Apache License, Version 2.0, especially in Sections A-C and the scope of the grants.
+This independent license differs from the Apache License, Version 2.0, especially in Sections A-C and the scope of the grants. Section 4 removes attribution duties and Section 9 omits fee language. The purpose test in Section C.5 draws on CC BY-NC 4.0, Section 1(i). This is a separate license.

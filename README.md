@@ -9,12 +9,12 @@
 <br />
 <br />
 
-[![LAIONIZE License](./badges/laionize-badge.svg)](./licenses/LAIONIZE-1.0-draft.md)
-[![LAIONIZE NC License](./badges/laionize-nc-badge.svg)](./licenses/LAIONIZE-NC-1.0-draft.md)
+[![LAIONIZE License](./badges/laionize-badge.svg)](./licenses/LAIONIZE-1.0.md)
+[![LAIONIZE NC License](./badges/laionize-nc-badge.svg)](./licenses/LAIONIZE-NC-1.0.md)
 [![Project Website](https://img.shields.io/badge/website-projects.laion.ai-007E71?style=flat&labelColor=1D374E)](https://projects.laion.ai/laionize-license/)
-[![Version 1.0 Draft](https://img.shields.io/badge/version-1.0%20draft-007E71?style=flat&labelColor=1D374E)](./docs/DRAFT-REFINEMENTS.md)
+[![Version 1.0](https://img.shields.io/badge/version-1.0-007E71?style=flat&labelColor=1D374E)](./docs/DRAFT-REFINEMENTS.md)
 [![GitHub Stars](https://img.shields.io/github/stars/LAION-AI/laionize-license?style=flat&logo=github&color=007E71&labelColor=1D374E)](https://github.com/LAION-AI/laionize-license/stargazers)
-[![Public Review](https://img.shields.io/github/issues/LAION-AI/laionize-license?style=flat&logo=github&label=review%20feedback&color=C9421A&labelColor=1D374E)](https://github.com/LAION-AI/laionize-license/issues)
+[![Feedback](https://img.shields.io/github/issues/LAION-AI/laionize-license?style=flat&logo=github&label=feedback&color=C9421A&labelColor=1D374E)](https://github.com/LAION-AI/laionize-license/issues)
 
 <br />
 
@@ -32,7 +32,9 @@
 ---
 
 > [!IMPORTANT]
-> **Version 1.0 — Draft for Public Review.** Both **LAIONIZE** and **LAIONIZE NC** are proposed licenses open for legal, technical, and community review ([feedback welcome](./CONTRIBUTING.md)). This repository is informational and **not legal advice**. Because these licenses impose conduct-based reciprocity conditions (and, for `LAIONIZE NC`, a NonCommercial scope), they are **not OSI-approved Open Source licenses**.
+> **Version 1.0** · [LAIONIZE](./licenses/LAIONIZE-1.0.md#license-terms) · [LAIONIZE NC](./licenses/LAIONIZE-NC-1.0.md#license-terms)
+>
+> Each PDF opens with a two-page preface. The license terms begin on **page 3** at Section A. This repository is informational and **not legal advice**. Because these licenses impose conduct-based reciprocity conditions (and, for `LAIONIZE NC`, a NonCommercial scope), they are **not OSI-approved Open Source licenses**.
 
 ---
 
@@ -63,9 +65,9 @@ The **LAIONIZE Licenses** address this asymmetry with a single, transparent rule
 
 Choose **LAIONIZE** when you want Apache 2.0-style commercial + non-commercial freedom with Open Research Reciprocity. Choose **LAIONIZE NC** when you want frictionless non-commercial research sharing with no attribution overhead.
 
-| Dimension | 🟢 **LAIONIZE 1.0** *(Draft)* | 🟠 **LAIONIZE NC 1.0** *(Draft)* |
+| Dimension | 🟢 **LAIONIZE 1.0** | 🟠 **LAIONIZE NC 1.0** |
 | :--- | :--- | :--- |
-| **Full License Text** | [Markdown](./licenses/LAIONIZE-1.0-draft.md) · [PDF](./licenses/LAIONIZE-1.0-draft.pdf) &nbsp;&middot;&nbsp; [Plain Text (`LICENSE`)](./licenses/LAIONIZE-1.0-draft.txt) | [Markdown](./licenses/LAIONIZE-NC-1.0-draft.md) · [PDF](./licenses/LAIONIZE-NC-1.0-draft.pdf) &nbsp;&middot;&nbsp; [Plain Text (`LICENSE`)](./licenses/LAIONIZE-NC-1.0-draft.txt) |
+| **Full License Text** | [Markdown](./licenses/LAIONIZE-1.0.md) · [PDF](./licenses/LAIONIZE-1.0.pdf) &nbsp;&middot;&nbsp; [Plain Text (`LICENSE`)](./licenses/LAIONIZE-1.0.txt) | [Markdown](./licenses/LAIONIZE-NC-1.0.md) · [PDF](./licenses/LAIONIZE-NC-1.0.pdf) &nbsp;&middot;&nbsp; [Plain Text (`LICENSE`)](./licenses/LAIONIZE-NC-1.0.txt) |
 | **Commercial Use** | ✅ Permitted *(for eligible parties)* | ❌ NonCommercial only *(Sec. C.5; commercial use requires separate permission)* |
 | **Non-Commercial Use** | ✅ Permitted *(for eligible parties)* | ✅ Permitted *(for eligible parties)* |
 | **Open Research Reciprocity** | ✅ Required *(Sections A–C)* | ✅ Required *(Sections A–C)* |
@@ -132,11 +134,11 @@ Sections **A.2**, **A.6**, and **B.3** establish clear, practical rules for auto
 Download the plain-text license file directly to the root of your project as `LICENSE`:
 
 ```bash
-# Option A: LAIONIZE 1.0 Draft (Commercial + Non-Commercial)
-curl -fsSL https://raw.githubusercontent.com/LAION-AI/laionize-license/main/licenses/LAIONIZE-1.0-draft.txt -o LICENSE
+# Option A: LAIONIZE 1.0 (Commercial + Non-Commercial)
+curl -fsSL https://raw.githubusercontent.com/LAION-AI/laionize-license/main/licenses/LAIONIZE-1.0.txt -o LICENSE
 
-# Option B: LAIONIZE NC 1.0 Draft (Non-Commercial Only, No Attribution Required)
-curl -fsSL https://raw.githubusercontent.com/LAION-AI/laionize-license/main/licenses/LAIONIZE-NC-1.0-draft.txt -o LICENSE
+# Option B: LAIONIZE NC 1.0 (Non-Commercial Only, No Attribution Required)
+curl -fsSL https://raw.githubusercontent.com/LAION-AI/laionize-license/main/licenses/LAIONIZE-NC-1.0.txt -o LICENSE
 ```
 
 ### Step 2: Add a Release Notice (and optional Manifest)
@@ -145,7 +147,7 @@ Include the release notice from the Appendix (or customize our full templates fo
 
 ```text
 [Work and version] is licensed by [rights holder] under the LAIONIZE License,
-Version 1.0 (Draft for review). See the accompanying LICENSE file for
+Version 1.0. See the accompanying LICENSE file for
 eligibility, agent verification, and redistribution conditions.
 Exclusions: [list separately licensed components or "none"].
 ```
@@ -156,7 +158,7 @@ Exclusions: [list separately licensed components or "none"].
 ```yaml
 ---
 license: other
-license_name: laionize-1.0-draft # or laionize-nc-1.0-draft
+license_name: laionize-1.0 # or laionize-nc-1.0
 license_link: LICENSE
 ---
 ```
@@ -169,10 +171,10 @@ Show visitors (and automated tools) your license with the official 20 px pure-ve
 
 | Variant | Style | Preview | Markdown Snippet *(Direct GitHub Link)* |
 | :--- | :--- | :---: | :--- |
-| **LAIONIZE** | Standard | [![LAIONIZE License](./badges/laionize-badge.svg)](./licenses/LAIONIZE-1.0-draft.md) | `[![LAIONIZE License](https://raw.githubusercontent.com/LAION-AI/laionize-license/main/badges/laionize-badge.svg)](./LICENSE)` |
-| **LAIONIZE NC** | Standard | [![LAIONIZE NC License](./badges/laionize-nc-badge.svg)](./licenses/LAIONIZE-NC-1.0-draft.md) | `[![LAIONIZE NC License](https://raw.githubusercontent.com/LAION-AI/laionize-license/main/badges/laionize-nc-badge.svg)](./LICENSE)` |
-| **LAIONIZE** | Compact | [![LAIONIZE License](./badges/laionize-compact-badge.svg)](./licenses/LAIONIZE-1.0-draft.md) | `[![LAIONIZE License](https://raw.githubusercontent.com/LAION-AI/laionize-license/main/badges/laionize-compact-badge.svg)](./LICENSE)` |
-| **LAIONIZE NC** | Compact | [![LAIONIZE NC License](./badges/laionize-nc-compact-badge.svg)](./licenses/LAIONIZE-NC-1.0-draft.md) | `[![LAIONIZE NC License](https://raw.githubusercontent.com/LAION-AI/laionize-license/main/badges/laionize-nc-compact-badge.svg)](./LICENSE)` |
+| **LAIONIZE** | Standard | [![LAIONIZE License](./badges/laionize-badge.svg)](./licenses/LAIONIZE-1.0.md) | `[![LAIONIZE License](https://raw.githubusercontent.com/LAION-AI/laionize-license/main/badges/laionize-badge.svg)](./LICENSE)` |
+| **LAIONIZE NC** | Standard | [![LAIONIZE NC License](./badges/laionize-nc-badge.svg)](./licenses/LAIONIZE-NC-1.0.md) | `[![LAIONIZE NC License](https://raw.githubusercontent.com/LAION-AI/laionize-license/main/badges/laionize-nc-badge.svg)](./LICENSE)` |
+| **LAIONIZE** | Compact | [![LAIONIZE License](./badges/laionize-compact-badge.svg)](./licenses/LAIONIZE-1.0.md) | `[![LAIONIZE License](https://raw.githubusercontent.com/LAION-AI/laionize-license/main/badges/laionize-compact-badge.svg)](./LICENSE)` |
+| **LAIONIZE NC** | Compact | [![LAIONIZE NC License](./badges/laionize-nc-compact-badge.svg)](./licenses/LAIONIZE-NC-1.0.md) | `[![LAIONIZE NC License](https://raw.githubusercontent.com/LAION-AI/laionize-license/main/badges/laionize-nc-compact-badge.svg)](./LICENSE)` |
 
 <sub>The paw outline in the logos and badges is adapted from [LAION's logo](https://laion.ai/images/logo.svg).</sub>
 
@@ -223,9 +225,9 @@ See <a href="./docs/DRAFT-REFINEMENTS.md"><code>docs/DRAFT-REFINEMENTS.md</code>
 
 ```text
 laionize-license/
-├── LICENSE                                # Repository license (LAIONIZE 1.0 Draft)
+├── LICENSE                                # Repository license (LAIONIZE 1.0)
 ├── README.md                              # Overview, theory, comparison, adoption guide & star history
-├── CONTRIBUTING.md                        # Public review guidelines for v1.0 drafts
+├── CONTRIBUTING.md                        # Contributor guidelines
 ├── assets/
 │   ├── logo-light.svg                     # LAION paw reciprocity hero banner (light theme)
 │   ├── logo-dark.svg                      # LAION paw reciprocity hero banner (dark theme)
@@ -238,13 +240,13 @@ laionize-license/
 │   ├── laionize-compact-badge.svg         # Compact LAIONIZE paw + reciprocity arrows badge
 │   └── laionize-nc-compact-badge.svg      # Compact LAIONIZE NC paw badge
 ├── licenses/
-│   ├── LAIONIZE-1.0-draft.md              # LAIONIZE 1.0 Draft (formatted Markdown)
-│   ├── LAIONIZE-1.0-draft.pdf             # LAIONIZE 1.0 Draft (printable PDF)
-│   ├── LAIONIZE-1.0-draft.txt             # LAIONIZE 1.0 Draft (drop-in LICENSE text)
-│   ├── LAIONIZE-NC-1.0-draft.md           # LAIONIZE NC 1.0 Draft (formatted Markdown)
-│   ├── LAIONIZE-NC-1.0-draft.pdf          # LAIONIZE NC 1.0 Draft (printable PDF)
-│   ├── LAIONIZE-NC-1.0-draft.txt          # LAIONIZE NC 1.0 Draft (drop-in LICENSE text)
-│   └── laion-header.png                   # LAION header graphic used in license Markdown drafts
+│   ├── LAIONIZE-1.0.md                    # Formatted license with preface
+│   ├── LAIONIZE-1.0.pdf                   # Printable license with preface
+│   ├── LAIONIZE-1.0.txt                   # Plain text for LICENSE
+│   ├── LAIONIZE-NC-1.0.md                 # Non-commercial license with preface
+│   ├── LAIONIZE-NC-1.0.pdf                # Printable non-commercial license
+│   ├── LAIONIZE-NC-1.0.txt                # Plain text for LICENSE
+│   └── laion-header.png                   # Markdown header
 ├── templates/
 │   ├── RELEASE-NOTICE-LAIONIZE.md         # Release notice & YAML manifest (LAIONIZE)
 │   ├── RELEASE-NOTICE-LAIONIZE-NC.md      # Release notice & YAML manifest (LAIONIZE NC)
@@ -259,11 +261,11 @@ laionize-license/
 
 ## Contributing and Feedback
 
-We invite open-source maintainers, independent researchers, legal scholars, and AI agent developers to review the **Version 1.0 Drafts** and help refine them before a stable 1.0 release:
+We invite open-source maintainers, independent researchers, legal scholars, and AI agent developers to share their experience with **Version 1.0** and suggest improvements for future versions.
 
 - **Spot an ambiguity or edge case?** Open a [Clause Feedback issue](https://github.com/LAION-AI/laionize-license/issues/new?template=clause-feedback.md).
 - **Applying LAIONIZE to your model or dataset?** Ask in an [Adoption Question issue](https://github.com/LAION-AI/laionize-license/issues/new?template=adoption-question.md).
-- **Read [`CONTRIBUTING.md`](./CONTRIBUTING.md)** for drafting principles before opening a pull request.
+- **Read [`CONTRIBUTING.md`](./CONTRIBUTING.md)** for contribution guidelines before opening a pull request.
 
 ---
 
