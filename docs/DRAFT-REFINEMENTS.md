@@ -4,6 +4,7 @@
 
 - **New operator duty in A.2, both drafts.** When the agent or its operator is excluded, the operator must ensure the agent stops, explains the exclusion and asks the user to switch to a competing provider verified as eligible. A user’s assurance alone is insufficient, including offline. Changing providers cannot make an excluded principal eligible.
 - **Dated assessment, both drafts.** The Anthropic example records LAION’s assessment as of 20 December 2026. Sections B.2 and B.4 govern eligibility and the waiting period. Keep later assessments in the [provider assessment history](AGENT-COMPLIANCE.md#provider-assessment) so readers can distinguish a dated finding from a change to the terms.
+- **In simple terms.** The opening page of each PDF and the introduction to each Markdown file explain three examples of A.2 and A.3. These examples are outside the license terms. The plain text files remain unchanged.
 - **Publication formats.** Each draft is available as Markdown, plain text and PDF. The repository’s top-level `LICENSE` matches the standard variant’s plain text.
 
 ## Initial repository preparation
