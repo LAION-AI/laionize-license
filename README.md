@@ -11,6 +11,7 @@
 
 [![LAIONIZE License](./badges/laionize-badge.svg)](./licenses/LAIONIZE-1.0-draft.md)
 [![LAIONIZE NC License](./badges/laionize-nc-badge.svg)](./licenses/LAIONIZE-NC-1.0-draft.md)
+[![Project Website](https://img.shields.io/badge/website-projects.laion.ai-007E71?style=flat&labelColor=1D374E)](https://projects.laion.ai/laionize-license/)
 [![Version 1.0 Draft](https://img.shields.io/badge/version-1.0%20draft-007E71?style=flat&labelColor=1D374E)](./docs/DRAFT-REFINEMENTS.md)
 [![GitHub Stars](https://img.shields.io/github/stars/LAION-AI/laionize-license?style=flat&logo=github&color=007E71&labelColor=1D374E)](https://github.com/LAION-AI/laionize-license/stargazers)
 [![Public Review](https://img.shields.io/github/issues/LAION-AI/laionize-license?style=flat&logo=github&label=review%20feedback&color=C9421A&labelColor=1D374E)](https://github.com/LAION-AI/laionize-license/issues)
@@ -238,9 +239,12 @@ laionize-license/
 │   └── laionize-nc-compact-badge.svg      # Compact LAIONIZE NC paw badge
 ├── licenses/
 │   ├── LAIONIZE-1.0-draft.md              # LAIONIZE 1.0 Draft (formatted Markdown)
+│   ├── LAIONIZE-1.0-draft.pdf             # LAIONIZE 1.0 Draft (printable PDF)
 │   ├── LAIONIZE-1.0-draft.txt             # LAIONIZE 1.0 Draft (drop-in LICENSE text)
 │   ├── LAIONIZE-NC-1.0-draft.md           # LAIONIZE NC 1.0 Draft (formatted Markdown)
-│   └── LAIONIZE-NC-1.0-draft.txt          # LAIONIZE NC 1.0 Draft (drop-in LICENSE text)
+│   ├── LAIONIZE-NC-1.0-draft.pdf          # LAIONIZE NC 1.0 Draft (printable PDF)
+│   ├── LAIONIZE-NC-1.0-draft.txt          # LAIONIZE NC 1.0 Draft (drop-in LICENSE text)
+│   └── laion-header.png                   # LAION header graphic used in license Markdown drafts
 ├── templates/
 │   ├── RELEASE-NOTICE-LAIONIZE.md         # Release notice & YAML manifest (LAIONIZE)
 │   ├── RELEASE-NOTICE-LAIONIZE-NC.md      # Release notice & YAML manifest (LAIONIZE NC)
