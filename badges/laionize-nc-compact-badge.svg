@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="106" height="20" viewBox="0 0 106 20" role="img" aria-label="LAIONIZE NC License">
+<title>LAIONIZE NC License</title>
+<desc>LAION paw print and LAIONIZE lettering with an orange NC tab for noncommercial use.</desc>
+<!-- Paw adapted from https://laion.ai/images/logo.svg -->
+<defs>
+<linearGradient id="sheen" x2="0" y2="100%">
+<stop offset="0" stop-color="#FFFFFF" stop-opacity="0.10"/>
+<stop offset="1" stop-color="#000000" stop-opacity="0.08"/>
+</linearGradient>
+<clipPath id="pill">
+<rect width="106" height="20" rx="4"/>
+</clipPath>
+</defs>
+<g clip-path="url(#pill)">
+<rect width="82" height="20" fill="#1D374E"/>
+<rect x="81" width="25" height="20" fill="#FFA459"/>
+<rect width="106" height="20" fill="url(#sheen)"/>
+</g>
+<g fill-rule="evenodd">
+<g transform="translate(5 3) scale(.024)">
+<path fill="#FFFFFF" d="M61.3 313.0c-69.14-42.9-83.4-154.1-22.3-209.8 39.5-16.3 69.5 27.56 78.6 60.6 22.1 37.43 27.0 87.9-6.8 120.3-13.0 14.4-30.3 25.17-49.4 29.0ZM478.9 307.5c-34.8-19.6-84.0-57.8-61.1-102.7 22.4-34.9 39.6-89.9 86.5-95.3 43.3-3.2 61.6 44.3 61.1 80.3-1.06 43.67-18.3 93.7-58.6 115.4-8.7 3.7-18.7 5.0-27.9 2.3ZM186.3 233.7c-51.5-31.0-54.4-98.1-58.6-151.5-.819-51.4 75.6-97.6 106.0-43.2 21.0 44.82 46.0 97.5 26.7 147.3-12.2 29.5-44.9 42.3-74.2 47.46ZM373.9 233.44c-61.1 1.8-92.9-69.5-77.1-121.9.364-42.0 15.7-114.9 71.9-103.3 60.7 23.5 73.6 106.1 44.67 158.9-14.5 21.4-13.3 53.84-39.5 66.3Z"/>
+<path fill="#FFA459" d="M283.1 577.9c-34.9-27.7-86.4 3.5-120.8-30.5-48.6-23.9-42.27-80.3-60.5-122.1-27.6-36.1-20.0-84.6 11.8-115.3 45.0-59.0 125.67-80.0 196.7-70.5 56.6 11.6 107.3 42.5 153.9 75.4 35.6 26.01 30.3 72.0 3.4 101.6-20.0 41.7-32.1 94.1-74.5 119.2-35.27-5.0-107.0-35.85-97.9 31.34-1.7 5.5-6.5 9.7-12.0 10.83Z"/>
+</g>
+<g transform="translate(23 5) scale(0.091 0.1)" fill="#FFFFFF">
+<path transform="translate(0 0)" d="M0 0 H22 V80 H63 V100 H0Z"/>
+<path transform="translate(70 0)" d="M0 100 L34 0 H55 L89 100 H65 L59 80 H29 L23 100Z M34 62 H54 L44 27Z"/>
+<path transform="translate(169 0)" d="M0 0 H22 V100 H0Z"/>
+<path transform="translate(204 0)" d="M0 42 C0 14 15 -2 40 -2 C65 -2 80 14 80 42 V58 C80 86 65 102 40 102 C15 102 0 86 0 58Z M22 41 V59 C22 75 28 82 40 82 C52 82 58 75 58 59 V41 C58 25 52 18 40 18 C28 18 22 25 22 41Z"/>
+<path transform="translate(297 0)" d="M0 100 V0 H20 L57 60 V0 H78 V100 H58 L21 40 V100Z"/>
+<path transform="translate(388 0)" d="M0 0 H22 V100 H0Z"/>
+<path transform="translate(422 0)" d="M1 0 H70 V17 L27 81 H71 V100 H0 V83 L43 19 H1Z"/>
+<path transform="translate(505 0)" d="M0 0 H66 V19 H22 V40 H60 V59 H22 V81 H66 V100 H0Z"/>
+</g>
+<g transform="translate(86 5) scale(0.091 0.1)" fill="#1D374E">
+<path transform="translate(0 0)" d="M0 100 V0 H20 L57 60 V0 H78 V100 H58 L21 40 V100Z"/>
+<path transform="translate(92 0)" d="M77 31 L56 36 C54 24 48 18 39 18 C28 18 22 25 22 42 V58 C22 75 28 82 39 82 C49 82 54 76 56 64 L77 69 C73 91 60 102 39 102 C14 102 0 86 0 58 V42 C0 14 14 -2 39 -2 C60 -2 73 9 77 31Z"/>
+</g>
+</g>
+<rect x="0.25" y="0.25" width="105.5" height="19.5" rx="3.75" fill="none" stroke="#FFFFFF" stroke-opacity="0.14" stroke-width="0.5"/>
+</svg>
