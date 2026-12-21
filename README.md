@@ -34,7 +34,9 @@
 > [!IMPORTANT]
 > **Version 1.0** · [LAIONIZE](./licenses/LAIONIZE-1.0.md#license-terms) · [LAIONIZE NC](./licenses/LAIONIZE-NC-1.0.md#license-terms)
 >
-> Each PDF opens with a two-page preface. The license terms begin on **page 3** at Section A. This repository is informational and **not legal advice**. Because these licenses impose conduct-based reciprocity conditions (and, for `LAIONIZE NC`, a NonCommercial scope), they are **not OSI-approved Open Source licenses**.
+> Each license PDF opens with a two-page preface. The license terms begin on **page 3** at Section A. This repository is informational and **not legal advice**. Because these licenses impose conduct-based reciprocity conditions (and, for `LAIONIZE NC`, a NonCommercial scope), they are **not OSI-approved Open Source licenses**.
+>
+> [**LAIONIZE and the Open Source Definition** (PDF, 6 pages)](./docs/LAIONIZE-OSD-REVIEW.pdf) examines both licenses against all ten criteria and proposes an open release pilot. This discussion paper leaves the 1.0 terms unchanged.
 
 ---
 
@@ -253,6 +255,7 @@ laionize-license/
 │   └── ELIGIBILITY-CHECK-LOG.md           # Section B.3 verification log template
 └── docs/
     ├── FAQ.md                             # Comprehensive plain-English FAQ
+    ├── LAIONIZE-OSD-REVIEW.pdf            # OSD analysis and proposals for future releases
     ├── AGENT-COMPLIANCE.md                # Operational guide & AGENTS.md snippet for AI agents
     └── DRAFT-REFINEMENTS.md               # Transparent changelog of v1.0 draft clarity refinements
 ```
